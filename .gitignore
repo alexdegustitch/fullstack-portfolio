@@ -1,0 +1,44 @@
+# Global
+*.log
+*.DS_Store
+.env
+__pycache__/
+*.pyc
+*.swp
+
+# Node (React frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+frontend/.vercel/
+
+# Python (Flask, FastAPI)
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+**/.mypy_cache/
+
+# Java
+**/*.class
+**/*.jar
+**/.classpath
+**/.project
+**/.idea/
+
+# C++
+**/*.o
+**/*.out
+**/a.out
+**/engine            
+**/*.exe
+
+# VSCode
+.vscode/
+
+# Docker
+**/.docker/
+**/.dockerignore
+
+# OS junk
+Thumbs.db
