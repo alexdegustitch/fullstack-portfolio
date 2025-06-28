@@ -30,12 +30,12 @@ export function Profile() {
     return (
         <div className="flex flex-col md:flex-row min-h-screen bg-gray-50">
             {/* Sidebar */}
-            <ProjectsSidenav projectsData={interactiveProjectsData} />
+            <ProjectsSidenav projectsData={interactiveProjectsData} className= {"w-full md:w-80  p-4 bg-white shadow-lg rounded-xl md:sticky md:top-0 mr-2 ml-2"} />
 
             {/* Main Content */}
-            <main className="flex-1 p-6">
+            <main className="flex-1 p-4">
                 {/* Banner */}
-                <div className="relative mt-8 h-72 w-full overflow-hidden rounded-xl bg-[url('/img/background-image.jpg')] bg-cover bg-center">
+                <div className="relative mt-0 h-72 w-full overflow-hidden rounded-xl bg-[url('/img/background-image.jpg')] bg-cover bg-center">
                     <div className="absolute inset-0 bg-gray-900/75" />
                 </div>
 

@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./api
+    ports:
+      - "5050:5000"
+    volumes:
+      - ./backend/dots-boxes:/apps/dots-boxes

@@ -4,9 +4,9 @@ import PropTypes from "prop-types";
 import { NavLink } from "react-router-dom";
 import { Typography } from "@material-tailwind/react";
 
-export function ProjectsSidenav({ projectsData }) {
+export function ProjectsSidenav({ projectsData, className=""}) {
   return (
-    <aside className="w-full md:w-80 p-4 bg-white shadow-lg rounded-r-xl md:sticky md:top-0">
+    <aside className={`${className}`}>
       <Typography variant="h6" className="text-center mb-6">
         Try my Mini Projects
       </Typography>

@@ -1,0 +1,13 @@
+{
+  "m": 2,
+  "n": 2,
+  "level": 1,
+  "horizontalLines": ["E","E","E","E","E","E"],
+  "verticalLines":   ["E","E","E","E","E","E"],
+  "lineIdx": 0,
+  "lineDir": "H",
+  "currentPlayer": "B",
+  "computerPoints": 0,
+  "playerPoints": 0,
+  "squares": ["E","E","E","E"]
+}

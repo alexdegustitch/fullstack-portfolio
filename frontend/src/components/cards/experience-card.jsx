@@ -28,7 +28,7 @@ export function ExperienceCard({ experienceData }) {
 
         {/* Cards List with hover-to-reveal bullets */}
         <CardBody className="p-6 space-y-6">
-          <div className="grid grid-cols-1 gap-6">
+          <div className="grid grid-cols-1 gap-1">
             {experienceData.map(({ role, company, period, bullets }, idx) => (
               <Card
                 key={idx}
@@ -37,7 +37,7 @@ export function ExperienceCard({ experienceData }) {
                 className="group rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300"
               >
                 {/* Title area always visible */}
-                <CardHeader className="bg-blue-gray-50 p-4">
+                <CardHeader className="bg-blue-gray-50 p-4"  floated={false}>
                   <div className="flex flex-col">
                     <Typography variant="h6" className="text-blue-gray-800">
                       {role}

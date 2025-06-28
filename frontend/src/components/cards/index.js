@@ -6,3 +6,4 @@ export * from "@/components/cards/experience-card";
 export * from "@/components/cards/profile-header-card";
 export * from "@/components/cards/skills-card";
 export * from "@/components/cards/projects-card";
+export * from "@/components/cards/dots-and-boxes/game-status"

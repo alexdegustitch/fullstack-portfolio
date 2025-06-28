@@ -10,14 +10,14 @@ export const interactiveProjectsData = [
   {
     id: "weather-dashboard",
     name: "Weather Dashboard",
-    slug: "weather-dashboard",
+    slug: "car-price-predictor-app",
     image: "/img/projects/project2.jpg",
     description: "Fetch and display forecasts with a clean UI.",
   },
   {
     id: "tic-tac-toe-game",
     name: "Tic Tac Toe Game",
-    slug: "tic-tac-toe-game",
+    slug: "mastermind-game",
     image: "/img/projects/project3.jpg",
     description: "Play a Tic Tac Toe game.",
   },
